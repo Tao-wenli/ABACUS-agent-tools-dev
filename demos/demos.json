@@ -1,0 +1,177 @@
+[
+  {
+    "name": "铝原胞的能带和态密度计算",
+    "description": "耗时约10分钟",
+    "onlineUrl": "https://sidereus-ai.com/share/8ac92e1e711d41bbadfa0b15c399d8b8",
+    "message": "构建一个Al原胞，准备ABACUS计算输入，并开展ABACUS晶格结构优化任务，随后计算优化后结构的能带和态密度。",
+    "files": []
+  },
+  {
+    "name": "铁原胞的能带和态密度计算",
+    "description": "耗时约10分钟",
+    "onlineUrl": "https://sidereus-ai.com/share/85951c0283ae4cb484299bd25e3370d7",
+    "message": "请对BCC Fe原胞结构开展晶格结构优化，计算采用铁磁性设置，需打开自旋极化，设置Fe的磁矩为3，smearing_method为cold，smearing_sigma为0.008。并对优化后结构进行能带和态密度计算。",
+    "files": ["./strus/Fe_bcc.cif"]
+  },
+  {
+    "name": "钯表面吸附CO结构优化",
+    "description": "耗时约一小时",
+    "onlineUrl": "https://sidereus-ai.com/share/13ad5aaf6db341198ba78e59ca9c5071",
+    "message": "构建一个Pd(111)面吸附CO的结构，表面层数为4，扩胞2x1，真空层大小为20埃，CO到表面距离为2.5埃，随后使用ABACUS开展结构优化，力收敛限为0.05 eV/Angstrom。",
+    "files": []
+  },
+  {
+    "name": "Si的杂化泛函能带计算",
+    "description": "耗时约30分钟",
+    "onlineUrl": "https://sidereus-ai.com/share/d98fc1e0b2e243ed8bd44cad2596c332",
+    "message": "构建一个Si原胞，分别在PBE泛函和HSE泛函下计算优化后结构的能带，并比较不同泛函带来的不同能隙大小。",
+    "files": []
+  },
+  {
+    "name": "氮化镓的弹性常数计算",
+    "description": "耗时约3小时",
+    "onlineUrl": "https://sidereus-ai.com/share/ba2e697626a44e43a86181021fbafd5f",
+    "message": "请你下载一个GaN原胞，并计算GaN的弹性常数",
+    "files": []
+  },
+  {
+    "name": "铝晶胞的声子谱计算",
+    "description": "耗时约15分钟",
+    "onlineUrl": "https://sidereus-ai.com/share/b892e4dfafec4a1fb17003c513a753e3",
+    "message": "请对FCC Al晶胞结构进行声子谱计算",
+    "files": ["./strus/Al_fcc_conventional.cif"]
+  },
+  {
+    "name": "铝晶胞的EOS计算",
+    "description": "耗时约15分钟",
+    "onlineUrl": "https://sidereus-ai.com/share/54b0c2ef32c342dfa3dbf179cce63170",
+    "message": "请对FCC Al晶胞结构进行状态方程计算，在计算过程中按1%的比例缩放晶格，并且缩小和放大5个结构",
+    "files": ["./strus/Al_fcc_conventional.cif"]
+  },
+  {
+    "name": "氧化镁的NVT分子动力学模拟",
+    "description": "耗时约20分钟",
+    "onlineUrl": "https://sidereus-ai.com/share/1ced5f1cd2eb4c5d8dcc7af99df17464",
+    "message": "对MgO晶胞结构进行NVT分子动力学模拟。请你设置smearing_sigma为0.004，温度为300K，步数为20步，并使用berendsen恒温器。",
+    "files": ["./strus/MgO.STRU"]
+  },
+  {
+    "name": "水分子的振动分析",
+    "description": "耗时约15分钟",
+    "onlineUrl": "https://sidereus-ai.com/share/e477c0d789874289bc3e8dfc2772b785",
+    "message": "请你构建一个H2O分子，然后优化H2O分子的结构，优化方法选bfgs_trad，电子温度展宽设置为0.001，力收敛限为0.01 eV/Angstrom，最后用优化后的H2O分子结构计算振动频率和振动模式。",
+    "files": ["./strus/H2O.STRU"]
+  },
+  {
+    "name": "水分子的电荷密度差计算",
+    "description": "耗时约15分钟",
+    "onlineUrl": "https://sidereus-ai.com/share/828ed124f9a447199676db885b0e42cc",
+    "message": "请你从H2O分子结构出发，确认O原子是0号原子，并用这个结构文件准备ABACUS输入文件，然后计算将H2O划分为仅含O原子与仅含H原子的2个子系统与完整H2O分子之间的电荷密度差。",
+    "files": ["./strus/H2O.STRU"]
+  },
+  {
+    "name": "CoPt3的自旋密度计算",
+    "description": "耗时约15分钟",
+    "onlineUrl": "https://sidereus-ai.com/share/96fa304d79de4820821afb00264a20d8",
+    "message": "请计算我上传的CoPt3晶体结构的自旋密度。",
+    "files": ["./strus/CoPt3.STRU"]
+  },
+  {
+    "name": "铁晶胞的电子局域函数(ELF)",
+    "description": "耗时约20分钟",
+    "onlineUrl": "https://sidereus-ai.com/share/f83730c0c31549a48e7218e0496c24d8",
+    "message": "计算铁磁态BCC Fe晶胞的电子局域函数ELF",
+    "files": []
+  },
+  {
+      "name": "CoF3铁磁性材料SCF计算",
+      "description": "耗时约15分钟",
+      "onlineUrl": "https://sidereus-ai.com/share/820f06993f2c409fab0f9ab06e976692",
+      "message": "CoF3结构是一种铁磁性材料，请使用ABACUS对该材料做SCF计算。计算采用铁磁性设置，需打开自旋极化，并合理设置Co的磁矩。",
+      "files": ["./strus/CoF3.cif"]
+    },
+  {
+    "name": "氧化镍反铁磁性材料计算",
+    "description": "耗时约一小时",
+    "onlineUrl": "https://sidereus-ai.com/share/69672a6d8d2f4772b6178cc715177824",
+    "message": "氧化镍是一个典型的反铁磁金属氧化物，请你基于我上传的氧化镍结构，分别在铁磁性设置和反铁磁性设置下使用ABACUS进行晶格结构优化cell-relax，判断何种磁性下结构更加稳定，并对这一磁性下的结构计算其能带和态密度，计算采用PBE+U方法，对Ni的d轨道添加9的U值。",
+    "files": ["./strus/NiO.STRU"]
+  },
+  {
+    "name": "氧化铁反铁磁材料计算",
+    "description": "耗时约一小时",
+    "onlineUrl": "https://sidereus-ai.com/share/dbf7a0e4d5da4141a2a8820f4089f814",
+    "message": "氧化铁(alpha-Fe2O3)是一个典型的反铁磁金属氧化物，请你获取一个alpha-Fe2O3的六方晶胞结构，并使用ABACUS计算其反铁磁态的能带和态密度。计算采用PBE+U方法，对Fe的d轨道添加9.4的U值。",
+    "files": []
+  },
+  {
+    "name": "氧化钴表面SCF计算",
+    "description": "耗时约45分钟",
+    "onlineUrl": "https://sidereus-ai.com/share/42fc00136ce848019649346c4a8a69d7",
+    "message": "我上传了一个氧化钴(Co3O4)的311表面的结构，请你使用ABACUS进行该结构的SCF计算。由于该结构SCF难收敛，请你添加如下参数：1. 自旋混合参数：mixing_beta:0.1, mixing_ndim:20, mixing_beta_mag: 0.4；2  打开偶极矫正，且对真空层方向kspacing设置为1.00；3. scf_nmax设置为300, scf_thr设置为1e-7；4. 打开反铁磁设置，Co初猜磁矩设置为3。",
+    "files": ["./strus/Co3O4_311.vasp"]
+  },
+  {
+    "name": "TiC-Ni异质结的电荷密度差计算",
+    "description": "耗时约2小时",
+    "onlineUrl": "https://sidereus-ai.com/share/5f1731a577c043fdb6c28bcacdf0f0f1",
+    "message": "对我上传的结构优化后的TiC-Ni异质结体系，将体系划分为Ni表面子部分和TiC表面子部分，计算两部分之间的电荷密度差。请注意，本异质结体系很难收敛，请你给Ni赋予0.6的初始磁矩，并设置mixing_beta为0.025，scf_thr为1e-7。",
+    "files": ["./strus/TiC-Ni_opted.stru"]
+  },
+  {
+    "name": "氧化镁原胞的各项计算合集",
+    "description": "耗时约45分钟",
+    "onlineUrl": "https://sidereus-ai.com/share/4d16eacc8c2c475a8c16e42542143d88",
+    "message": "请准备一个MgO的原胞结构，然后准备ABACUS计算输入文件，将电子温度展宽设置为0.001。随后，先进行晶格结构优化，力收敛限和应力收敛限分别设置为0.001 eV/Angstrom和0.1 kbar，然后基于优化后结构依次开展300K下的声子谱和热力学量计算，能带和带隙计算，以及态密度与投影态密度计算。",
+    "files": []
+  },
+  {
+    "name": "NaCl的Bader电荷计算",
+    "description": "耗时约15分钟",
+    "onlineUrl": "https://sidereus-ai.com/share/bb2537a6128b4efa8d45979b865fca7b",
+    "message": "请计算NaCl晶体结构的Bader电荷。",
+    "files": ["./strus/NaCl.STRU"]
+  },
+  {
+    "name": "Al(110)表面的功函数计算",
+    "description": "耗时约15分钟",
+    "onlineUrl": "https://sidereus-ai.com/share/87484025a630442d8a9ed2b761ddab66",
+    "message": "请计算我上传的Al(110)面的功函数。",
+    "files": ["./strus/Al110.cif"]
+  },
+  {
+    "name": "全流程表面形成能计算",
+    "description": "任务耗时约四小时",
+    "onlineUrl": "https://sidereus-ai.com/share/a5547a4fa0e1467ab6da3f4f957e3b0b",
+    "message": "计算Pd(110)表面的形成能，分为如下步骤：\n1. 对Pd晶体做晶格结构优化，获取优化后Pd晶体的能量，以及优化后的结构\n2. 基于晶格结构优化后Pd晶体构建Pd(110)表面，开展结构优化后，获取能量。Pd(110)表面层数为4，扩胞2x1，真空层取20 Ang，mixing_beta取0.4, mixing_ndim取20\n3. 形成能计算：[（表面能量/表面结构原子数） - （体相能量/体相结构原子数）] / 2",
+    "files": []
+  },
+  {
+    "name": "全流程吸附能计算",
+    "description": "任务耗时约八小时",
+    "onlineUrl": "https://sidereus-ai.com/share/8f7d45c994224958b0c91caf73925f3d",
+    "message": "计算CO在Pd(111)面的吸附能，分为如下步骤：\n1. 对CO分子进行结构优化，K点使用Gamma点，smearing_sigma选择0.001\n2. 对Pd(111)表面进行结构优化，表面层数为4，扩胞2x1，真空层大小为20埃，力收敛限为0.05 eV/Angstrom\n3. 对Pd(111)面吸附CO的结构进行结构优化，表面层数为4，扩胞2x1，真空层大小为20埃，CO到表面距离为2.5埃，随后使用ABACUS优化其结构，力收敛限为0.05 eV/Angstrom\n4. 收集三次计算所得能量，并计算吸附能。公式：吸附能=吸附结构能量-表面能量-分子能量",
+    "files": []
+  },
+  {
+    "name": "全流程光学性质计算",
+    "description": "任务耗时约10分钟",
+    "onlineUrl": "https://sidereus-ai.com/share/2a36eec5184b4664b1f593d77019439f",
+    "message": "计算优化后的GeS四原子二维结构的光学性质，分为如下步骤：\n1. 读取当前上传的、已经优化好的GeS四原子二维结构（POSCAR），无需再次进行结构优化\n2. 基于该优化后结构进行静态自洽计算，获得电子基态结果\n3. 在自洽计算结果基础上计算介电函数\n4. 进一步计算吸收系数、反射率、折射率和消光系数等光学性质\n5. 收集并输出各项光学性质对应的数据文件和图像结果",
+    "files": []
+  },
+  {
+    "name": "全流程拉伸应变泊松比计算",
+    "description": "任务耗时约15分钟",
+    "onlineUrl": "https://sidereus-ai.com/share/e088019e57a8485b8fdd788a6c36b568",
+    "message": "计算优化后的GeS四原子二维结构的泊松比，分为如下步骤：\n1. 读取当前上传的、已经优化好的GeS四原子二维结构（POSCAR），无需再次进行初始结构优化\n2. 在目标方向施加一系列小幅拉伸应变\n3. 在每个应变点对结构进行弛豫，获得对应应变下的稳定结构\n4. 提取横向应变与纵向应变之间的变化关系\n5. 对各应变点结果进行拟合，并计算该结构的泊松比，输出相关数据与图像结果",
+    "files": []
+  },
+  {
+    "name": "全流程磁性与交错磁候选分析",
+    "description": "任务耗时约5分钟",
+    "onlineUrl": "https://sidereus-ai.com/share/67676418e4d14f9d9bbc98ac7af374b9",
+    "message": "对当前上传结构开展磁性与自旋劈裂分析，步骤如下：\n1. 读取当前上传的结构文件，准备 ABACUS 磁性计算输入。\n2. 设置 nspin=2，soc=0。\n3. 初始磁矩按全局原子编号设置：第3个原子 Cr=+3.0，第4个原子 Cr=-3.0，其余 O=0、S=0。\n4. 提交 SCF 前，先检查最终 STRU，确认第3、4个原子的 mag 已分别写成两个独立浮点数，而不是列表格式。\n5. 运行磁性 SCF，输出并总结 abacus.json、metrics.json、mulliken.txt 和最终 STRU 中的磁矩结果。\n6. 若磁性结果合理，则继续做 spin splitting 分析，固定 band_index=10，auto_select_band=0，kmesh_2d=\"51 51 1\"。\n7. pyatb 优先低并行运行；若失败，返回关键日志。\n8. 最终输出磁矩总结、自旋劈裂数据和图像结果。",
+    "files": []
+  }
+]

@@ -1,0 +1,38 @@
+{
+    "name": "ABACUS",
+    "display_name": "ABACUS",
+    "visible": true,
+    "max_tool_call_count": 4,
+    "dependencies": [],
+    "tags": [
+        "beta",
+        "First-Principle Calculation",
+        "Condensed-Phase Calculation"
+    ],
+    "version": "1.1.16",
+    "knowledge_bases": [
+        {
+            "code": "ABACUS",
+            "description": "ABACUS知识库。可获取ABACUS软件的相关知识，比如：ABACUS软件的合法输入参数及其意义，ABACUS软件及其开发团队，ABACUS软件背后的第一性原理理论基础，ABACUS所支持的功能等。",
+            "enabled": true,
+            "model": "default"
+        }
+    ],
+    "_sif_backend": "abacus:1.0.5",
+    "_deps": {
+        "abacus-agent-tools": {
+            "url": "https://github.com/QuantumMisaka/abacus-agent-tools/tree/sidereus-adam",
+            "version": "0.2.5"
+        },
+        "ase-abacus": "https://gitlab.com/1041176461/ase-abacus",
+        "abacustest": "via PyPI"
+    },
+    "description": "原子算筹：国产开源第一性原理计算软件",
+    "description_en": "ABACUS: Chinese open-source first-principles calculation package",
+    "author": {
+        "name": "量子御坂@星使智算团队&ABACUS社区",
+        "avatar": "https://galileo.obs.cn-north-4.myhuaweicloud.com/author/yuban.png"
+    },
+    "icon": "./icon.svg",
+    "display_name_en": "ABACUS"
+}
